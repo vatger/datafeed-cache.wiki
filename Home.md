@@ -39,8 +39,8 @@ DatafeedModelController:
     name: string;
     callsign: string;
     frequency: string;
-    facility: 0;
-    rating: 1;
+    facility: number;
+    rating: number;
     server: string;
     visual_range: number;
     text_atis?: Array<string>;
