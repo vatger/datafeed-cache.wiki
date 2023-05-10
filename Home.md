@@ -1,1 +1,1 @@
-Welcome to the datafeed-cache wiki!
+The following pages document the basic usage and response types of the datafeed-cache API. https://github.com/vatger/datafeed-cache/wiki/_new
