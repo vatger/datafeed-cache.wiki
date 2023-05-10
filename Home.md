@@ -100,9 +100,7 @@ DatafeedModelPrefile:
     cid: number;
     name: string;
     callsign: string;
-
     flight_plan: DatafeedModelPilotFlightPlan;
-
     last_updated: string;
 }
 ```
