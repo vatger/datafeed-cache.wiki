@@ -4,6 +4,23 @@ The following pages document the basic usage and response types of the datafeed-
 These types will be referenced in other parts of the documentation (e.g. in response data). 
 
 ```
+DatafeedModel:
+{
+    general: DatafeedModelGeneral;
+    pilots: Array<DatafeedModelPilot>;
+    controllers: Array<DatafeedModelController>;
+    atis: Array<DatafeedModelAtis>;
+    servers: Array<DatafeedModelServer>;
+    prefiles: Array<DatafeedModelPrefile>;
+    facilities: Array<DatafeedModelFacility>;
+    ratings: Array<DatafeedModelRating>;
+    pilot_ratings: Array<DatafeedModelPilotRating>;
+}
+```
+
+***
+
+```
 DatafeedModelGeneral:
 {
     version: number;
