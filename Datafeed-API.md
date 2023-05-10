@@ -24,3 +24,51 @@ Response:
     failed: boolean
 }
 ```
+
+## `/datafeed/controllers`
+Returns all controllers of the datafeed. 
+
+Response:
+```
+{
+    data: Array<DatafeedModelController>,
+    length: number,
+    failed: boolean
+}
+```
+
+## `/datafeed/pilots`
+Returns all pilots of the datafeed. 
+
+Response:
+```
+{
+    data: Array<DatafeedModelPilot>,
+    length: number,
+    failed: boolean
+}
+```
+
+## `/datafeed/atis`
+Returns all ATIS positions of the datafeed. 
+
+Response:
+```
+{
+    data: Array<DatafeedModelAtis>,
+    length: number,
+    failed: boolean
+}
+```
+
+## `/datafeed/servers`
+Returns all servers of the datafeed. 
+
+Response:
+```
+{
+    data: Array<DatafeedModelServer>,
+    length: number,
+    failed: boolean
+}
+```
