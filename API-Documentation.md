@@ -1,1 +1,0 @@
-The following pages document the basic usage and response types of the datafeed-cache API. 
