@@ -1,4 +1,5 @@
-The following pages document the basic usage and response types of the datafeed-cache API.
+The following pages document the basic usage and response types of the datafeed-cache API. 
+Note: All requests to the API are HTTP GET-Requests
 
 ## Defined Types (10.05.2023)
 These types will be referenced in other parts of the documentation (e.g. in response data). 
