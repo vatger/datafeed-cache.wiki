@@ -68,8 +68,8 @@ type DatafeedModelPilot =
     qnh_i_hg: number,
     qnh_mb: number,
     flight_plan: DatafeedModelPilotFlightPlan,
-    logon_time: string,				// ISO 8601 Timestamp (UTC)
-    last_updated: string			// ISO 8601 Timestamp (UTC)
+    logon_time: string,			// ISO 8601 Timestamp (UTC)
+    last_updated: string		// ISO 8601 Timestamp (UTC)
 }
 ```
 
@@ -102,7 +102,7 @@ type DatafeedModelPrefile =
     name: string,
     callsign: string,
     flight_plan: DatafeedModelPilotFlightPlan,
-    last_updated: string			// ISO 8601 Timestamp (UTC)
+    last_updated: string		// ISO 8601 Timestamp (UTC)
 }
 ```
 
@@ -119,8 +119,8 @@ type DatafeedModelAtis =
     visual_range: number,
     atis_code: string,
     text_atis: Array<string>,
-    last_updated: string,			// ISO 8601 Timestamp (UTC)
-    logon_time: string				// ISO 8601 Timestamp (UTC)
+    last_updated: string,		// ISO 8601 Timestamp (UTC)
+    logon_time: string			// ISO 8601 Timestamp (UTC)
 }
 ```
 
