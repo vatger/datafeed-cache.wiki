@@ -1,7 +1,7 @@
 The following pages document the basic usage and response types of the datafeed-cache API. 
 Note: All requests to the API are HTTP GET-Requests
 
-## Defined Types (as of 10.05.2023)
+## Defined Types (as of 12.06.2023)
 These types will be referenced in other parts of the documentation (e.g. in response data). 
 
 ```
@@ -16,6 +16,7 @@ DatafeedModel:
     facilities: Array<DatafeedModelFacility>;
     ratings: Array<DatafeedModelRating>;
     pilot_ratings: Array<DatafeedModelPilotRating>;
+    military_ratings: Array<DatafeedModelMilitaryRating>;
 }
 ```
 
@@ -58,6 +59,7 @@ DatafeedModelPilot:
     callsign: string;
     server: string;
     pilot_rating: number;
+    military_rating: number;
     latitude: number;
     longitude: number;
     altitude: number;
@@ -156,6 +158,15 @@ DatafeedModelRating:
 
 ```
 DatafeedModelPilotRating:
+{
+    id: number;
+    short_name: string;
+    long_name: string;
+}
+```
+
+```
+DatafeedModelMilitaryRating: 
 {
     id: number;
     short_name: string;
