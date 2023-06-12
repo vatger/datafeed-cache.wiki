@@ -79,9 +79,9 @@ Returns all pilot ratings of the datafeed.
 Response: 
 ```
 {
-    id: number,
-    short_name: string,
-    long_name: string
+    data: Array<DatafeedModelPilotRating>
+    length: number,
+    failed: boolean
 }
 ```
 
@@ -91,8 +91,8 @@ Returns all military ratings of the datafeed.
 Response: 
 ```
 {
-    id: number,
-    short_name: string,
-    long_name: string
+    data: Array<DatafeedModelMilitaryRating>
+    length: number,
+    failed: boolean
 }
 ```
