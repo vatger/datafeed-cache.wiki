@@ -44,7 +44,7 @@ type DatafeedModelController =
     rating: number,
     server: string,
     visual_range: number,
-    text_atis?: Array<string>,
+    text_atis: Array<string>,
     last_updated: string,		// ISO 8601 Timestamp (UTC)
     logon_time: string           	// ISO 8601 Timestamp (UTC)
 }
