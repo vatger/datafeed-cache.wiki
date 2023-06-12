@@ -72,3 +72,27 @@ Response:
     failed: boolean
 }
 ```
+
+## `/datafeed/pilot_ratings`
+Returns all pilot ratings of the datafeed.
+
+Response: 
+```
+{
+    id: number,
+    short_name: string,
+    long_name: string
+}
+```
+
+## `/datafeed/military_ratings`
+Returns all military ratings of the datafeed.
+
+Response: 
+```
+{
+    id: number,
+    short_name: string,
+    long_name: string
+}
+```
