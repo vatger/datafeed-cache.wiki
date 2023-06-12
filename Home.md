@@ -5,7 +5,6 @@ Note: All requests to the API are HTTP GET-Requests
 These types will be referenced in other parts of the documentation (e.g. in response data). 
 
 ```js
-DatafeedModel:
 {
     general: DatafeedModelGeneral;
     pilots: Array<DatafeedModelPilot>;
