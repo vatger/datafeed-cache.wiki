@@ -4,7 +4,7 @@ Note: All requests to the API are HTTP GET-Requests
 ## Defined Types (as of 12.06.2023)
 These types will be referenced in other parts of the documentation (e.g. in response data). 
 
-```
+```json
 DatafeedModel:
 {
     general: DatafeedModelGeneral;
