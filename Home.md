@@ -22,14 +22,14 @@ These types will be referenced in other parts of the documentation (e.g. in resp
 ***
 
 ```js
-DatafeedModelGeneral:
+type DatafeedModelGeneral =
 {
-    version: number;
-    reload: number;
-    update: string;
-    update_timestamp: string;
-    connected_clients: number;
-    unique_users: number;
+    version: number,
+    reload: number,
+    update: string,
+    update_timestamp: string,
+    connected_clients: number,
+    unique_users: number,
 }
 ```
 
