@@ -29,7 +29,7 @@ type DatafeedModelGeneral =
     update: string,
     update_timestamp: string,
     connected_clients: number,
-    unique_users: number,
+    unique_users: number
 }
 ```
 
