@@ -145,12 +145,11 @@ struct DatafeedFacility {
 }
 ```
 
-```js
-type DatafeedModelRating =
-{
-    id: number,
-    short: string,
-    long: string
+```rs
+struct DatafeedRating {
+    pub id: i32,
+    pub short: String,
+    pub long: String,
 }
 ```
 
